@@ -1,0 +1,59 @@
+G DEENA DHAYALAN 
+Full Stack Engineer 
+Chennai, Tamil Nadu, India  |  8220272132  |  deenavijay222@gmail.com 
+LinkedIn:   linkedin.com/in/deena-dhayalan-g-313729307 
+PROFESSIONAL SUMMARY 
+Motivated Full Stack Engineer with hands-on experience in software development, frontend development, and backend development, proficient 
+in Java, JavaScript, HTML5, and CSS3. Skilled in building responsive web applications, integrating REST APIs, and managing database systems using 
+Supabase and PostgreSQL. Completed a Full Stack Development Internship at DOMINOVA, contributing to real-world client projects using Git and 
+GitHub within an Agile Methodology and Software Development Life Cycle (SDLC) framework. Strong foundation in Object-Oriented Programming, 
+clean code practices, and performance optimization, with a proven ability to deliver responsive, user-centric applications from concept to 
+deployment. Recognized for problem solving, quick learning, and effective team collaboration in fast-paced development environments. 
+TECHNICAL SKILLS 
+Programming Languages: Java, JavaScript 
+Frontend Development: HTML5, CSS3, JavaScript, Responsive Web Design, UI Development 
+Backend Development: Java, REST APIs, CRUD Operations, API Integration 
+Database Management: Supabase, PostgreSQL 
+Version Control: Git, GitHub 
+Tools: VS Code, Netlify 
+INTERNSHIP EXPERIENCE 
+Full Stack Development Intern  —  DOMINOVA 
+June 2026 – Present 
+• Developed responsive and user-friendly web interfaces using HTML5, CSS3, and JavaScript, improving usability across devices. 
+• Assisted in building full stack web applications by integrating frontend interfaces with backend services and REST APIs. 
+• Worked on API integration and database connectivity to support dynamic, data-driven web applications. 
+• Collaborated with the development team using Git and GitHub for version control and code management. 
+• Participated in debugging, testing, and performance optimization of application features. 
+• Contributed to responsive UI improvements and followed Agile development practices while working on real-world client projects. 
+EDUCATION 
+Bachelor of Engineering – Computer Science and Engineering (CSE) 
+Rrase College of Engineering   |   2023 – 2027 
+PROJECTS 
+RRASE College Website   |   HTML5, CSS3, JavaScript, GitHub, Netlify 
+• Developed a fully responsive college website using HTML5, CSS3, and JavaScript, showcasing department information and structured navigation. 
+• Designed reusable UI components and a mobile-first layout to optimize performance and user experience across all devices. 
+• Implemented SEO-friendly page structure and accessibility best practices to improve content discoverability and usability. 
+• Ensured cross-browser compatibility through systematic testing across major browsers and screen sizes. 
+• Deployed the website on Netlify with version control managed through GitHub, enabling continuous updates. 
+Personal Portfolio Website   |   HTML5, CSS3, JavaScript, GitHub, Netlify 
+• Built a personal portfolio website to professionally showcase technical skills, academic projects, and contact information. 
+• Applied responsive design principles using CSS Flexbox and media queries to deliver a seamless experience across screen sizes. 
+• Designed a modern, accessible UI with clean navigation and consistent visual hierarchy. 
+• Optimized page load performance through efficient asset management and streamlined code. 
+• Deployed the site on Netlify with version control managed via GitHub for reliable hosting and updates. 
+Full Stack Web Application   |   Java, Supabase, PostgreSQL, REST API 
+• Developed a full stack web application integrating a Java backend with a Supabase (PostgreSQL) database for persistent data storage. 
+• Implemented secure user authentication, including sign-up, login, and session management, using Supabase Auth. 
+• Designed RESTful API endpoints to support CRUD operations and reliable API integration between frontend and backend. 
+• Built secure data storage workflows with proper API key management and access control. 
+• Tested and validated integration between the frontend interface and backend services to ensure application reliability. 
+CERTIFICATIONS 
+•   Digital marketing Fundamentals •   dominova student ambassador 
+• 
+Full stack development 1 week course 
+ACHIEVEMENTS 
+• Successfully developed and deployed the official RRASE College website, improving department visibility and student engagement. 
+• Completed a Full Stack Development Internship at DOMINOVA, contributing to real-world client projects. 
+• Built multiple responsive web applications integrating frontend and backend technologies. 
+• Problem Solving & Analytical Thinking — Breaks down complex challenges into structured, workable solutions. 
+• Team Collaboration, Communication & Adaptability — Works effectively in cross-functional teams and quickly adopts new tools and frameworks. 

@@ -1,0 +1,36 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Binary / large files not needed in repo
+*.dll
+*.ps1
+extract_pdf.ps1
+
+# Large video files - host externally (e.g. Cloudinary)
+public/*.mp4
+*.mp4
+
+# Root-level PDF (actual resume is in public/)
+/*.pdf
